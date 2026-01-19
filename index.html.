@@ -1,2 +1,51 @@
-GoPro de Joseph Gaby en #SoundCloud 
-https://on.soundcloud.com/Ps1e8FyFOntzdJy9Mc
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Fenix Group</title>
+    
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="FenixGroup">
+    
+    <link rel="apple-touch-icon" href="https://via.placeholder.com/180/059669/ffffff?text=F">
+
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --brand: #059669; --background: #fdfdfd; --text-main: #0f172a; --border: #f1f5f9;
+        }
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; background-color: var(--background); 
+            margin: 0; padding: 0; padding-top: env(safe-area-inset-top);
+        }
+        nav { 
+            background: white; padding: 1rem 1.5rem; border-bottom: 1px solid var(--border); 
+            display: flex; align-items: center; gap: 12px;
+        }
+        .logo-box { width: 40px; height: 40px; background: var(--brand); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; font-weight: 800; }
+        .container { padding: 1.5rem; }
+        .card { background: white; border: 1px solid var(--border); padding: 1rem; border-radius: 15px; box-shadow: 0 4px 6px rgba(0,0,0,0.02); }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo-box">F</div>
+    <div>
+        <div style="font-weight: 800; font-size: 1rem;">Fenix Group 🔥</div>
+        <div style="font-size: 0.7rem; color: #64748b;">App de Registro</div>
+    </div>
+</nav>
+
+<div class="container">
+    <div class="card">
+        <p style="margin:0; font-size:0.9rem; font-weight:600;">Bienvenido</p>
+        <p style="font-size:0.75rem; color:#64748b;">Usa el botón de compartir en Safari para instalar esta App.</p>
+    </div>
+</div>
+
+</body>
+</html>
